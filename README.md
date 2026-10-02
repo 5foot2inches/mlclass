@@ -1,6 +1,6 @@
 # Adaptive Reading
 
-**An eye-tracking reading tool that adapts text to the person reading it — built by a dyslexic reader, for readers who find long technical text hard.**
+**An eye-tracking reading tool that adapts text to the person reading it, for anyone who finds long technical reading hard going.**
 
 Point a webcam at yourself, open a textbook chapter, and the page rebuilds itself: cleaner typography, the hard words marked, a voice that reads along at *your* measured pace, highlights that become a study sheet, and a layout that quietly learns which words slow *you* down. Everything runs locally; nothing leaves your machine.
 
@@ -14,7 +14,7 @@ Repository: https://github.com/EmmaBucket/mlclass
 
 | While you read | What happens |
 |---|---|
-| **Adaptive page** | Any web chapter or local text file is rebuilt with dyslexia-informed typography: measured line lengths (62 characters, not 38 by accident — see *lessons*), generous spacing, the author's own headings and bold preserved, code blocks and equations rendered properly (`\beta_0` → β₀, spoken as "beta zero"). |
+| **Adaptive page** | Any web chapter or local text file is rebuilt with accessibility-informed typography: measured line lengths (62 characters, not 38 by accident — see *lessons*), generous spacing, the author's own headings and bold preserved, code blocks and equations rendered properly (`\beta_0` → β₀, spoken as "beta zero"). |
 | **Three reading modes** | *Comfort* (spacing + difficulty marks), *Focus* (calm, dense, no marks), *Skim* (topic sentences stay sharp, the rest recedes). Your choice is remembered. |
 | **Text controls** | Size, line spacing, line length, word and letter spacing — per mode, saved, restored, with a one-click reset. Light and dark themes with computed WCAG contrast (11:1 body text in both). |
 | **Read-along** | The browser's own speech engine reads at the pace *your* eyes were measured to read, with karaoke highlighting, resume-where-you-stopped, and per-paragraph start buttons. Pauses when you look down at your notes; resumes when you look back. |
@@ -110,7 +110,7 @@ This repository contains **code only**. The database, session screenshots, expor
 
 ## Limitations, honestly
 
-- **n = 1.** The personal model, the attention rule, and every "my data shows" statement in the profile page are one reader's data. The population model is 19 bilingual adults reading one Agatha Christie novel — a proxy for reading difficulty, not a dyslexia dataset.
+- **n = 1.** The personal model, the attention rule, and every "my data shows" statement in the profile page are one reader's data. The population model is 19 bilingual adults reading one Agatha Christie novel, which is a proxy for reading difficulty rather than a clinical reading-difference dataset.
 - **Comprehension is not yet measured.** Dwell time is a proxy. The recall prompts exist to fix this; until they accumulate, "faster" cannot be distinguished from "skimmed."
 - **Webcam precision** limits gaze to line-level at best (see lesson 4). Blink rate, presence, lean-in, and frown are calibration-free and comparable across sessions; anything word-level needs calibration under ~60 px.
 - **The reading-mode comparison in the profile is not an experiment.** You choose when to switch modes, so a mode used for hard passages will look slower even if it helps.
